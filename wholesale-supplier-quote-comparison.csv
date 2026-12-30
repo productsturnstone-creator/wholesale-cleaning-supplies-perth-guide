@@ -1,0 +1,8 @@
+﻿Supplier,Item or SKU,Required specification,Units per carton,Carton price AUD,GST basis,Allocated delivery or fees AUD per carton,Comparable total per carton AUD,Cost per usable unit AUD,Cost per 1000 usable units AUD,MOQ,Lead time confirmed,Availability,Approved compatibility,Quote valid until,Notes
+Example A,Paper towels,Illustrative equivalent specification,2400,48,Same hypothetical basis,0,48,0.02,20,,,,,,Illustrative figures only; not live quote.
+Example B,Paper towels,Illustrative equivalent specification,3000,54,Same hypothetical basis,0,54,0.018,18,,,,,,Illustrative figures only; not live quote.
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,

@@ -1,0 +1,9 @@
+﻿Site,Category,SKU,Unit of issue,Units per carton,Average units per operating day,Lead time operating days,Safety stock units,Calculated reorder point units,Usable on-hand units,Confirmed incoming units,Committed unfilled units,Inventory position units,Target coverage operating days,Whole cartons to order,Status,Notes
+Example only,Hand towels,7200,sheet,2400,240,2,480,960,,,,,,,Example,Published carton count; usage and lead time hypothetical. Recalculate using actual site records.
+,Bin liners,,liner,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Toilet rolls,,roll,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Disposable gloves,,glove,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Cleaning supplies,,approved unit,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Catering products,,item,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Soap refills,,compatible refill,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
+,Cleaning accessories,,item,,,,,,,,,,,,To assess,"Enter approved item, pack size and actual stock and usage."
